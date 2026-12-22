@@ -8,6 +8,7 @@ export interface Ticket {
   verifiedDate?: string;
   verifiedTime?: string;
   verifiedByName?: string;
+  
 }
 
 export const tickets: Ticket[] = [
