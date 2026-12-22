@@ -2,7 +2,7 @@
   "name": "ishq-e-mehfil",
   "version": "1.0.0",
   "private": true,
-  "description": "Ishq e Mehfil - ticket verification portal",
+  "description": "Biye Bilash - ticket verification portal",
   "main": "dist/backend/server.js",
   "scripts": {
     "dev": "tsx watch backend/server.ts",
